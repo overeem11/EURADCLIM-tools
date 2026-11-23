@@ -23,7 +23,7 @@ An advantage with respect to the ODIM-HDF5 files, is that the netCDF CF-1.8 file
 # EURADCLIM datasets
 The EURADCLIM datasets of 1-h and 24-h precipitation accumulations become publicly available at the Copernicus Climate Data Store: https://cds.climate.copernicus.eu/. The accompanying scientific article can be found here: https://doi.org/10.5194/essd-15-1441-2023 (version 1 of the dataset).
 
-# Usage - Example for "VisualizeHDF5ODIMCartopy.py"
+# Usage - Example for "Visualize_netCDF4_CF_Cartopy.py"
 First obtain the file "RAD_OPERA_24H_RAINFALL_ACCUMULATION_201305311400_v4.nc" from EURADCLIM and then run:
 ```
 python Visualize_netCDF4_CF_Cartopy.py RAD_OPERA_24H_RAINFALL_ACCUMULATION_201305311400_v4.nc RAD_OPERA_24H_RAINFALL_ACCUMULATION_201305311400_EURADCLIM.jpg 'EURADCLIM V4' '24-h precip depth (mm)' CbF '[1,10,20,30,40,50,60]' DrawCountries DrawCoastlines DrawLakelines DoNotColorSetUnder ColorBar '(a) End: 31 May 2013 14 UTC' lightgray lightblue 300 24 29 31 21 NA NA NA DrawNorthArrow DrawScaleBar 'precipitation_amount'
@@ -31,7 +31,7 @@ python Visualize_netCDF4_CF_Cartopy.py RAD_OPERA_24H_RAINFALL_ACCUMULATION_20130
 <img src="RAD_OPERA_24H_RAINFALL_ACCUMULATION_201305311400_EURADCLIM.jpg" alt="drawing" width="500"/>
 Corresponds to Figure 10 in https://doi.org/10.5194/essd-2022-334, but based here on EURADCLIM version 4. Map made with Natural Earth. Free vector and raster map data &copy naturalearthdata.com.
 
-# Usage - Example for "VisualizeHDF5ODIMCartopyOSM_GM.py"
+# Usage - Example for "Visualize_netCDF4_CF_CartopyOSM_GM.py"
 First obtain the file "RAD_OPERA_HOURLY_RAINFALL_ACCUMULATION_202010021400_v4.nc from EURADCLIM and then run:
 ```
 python Visualize_netCDF4_CF_CartopyOSM_GM.py RAD_OPERA_HOURLY_RAINFALL_ACCUMULATION_202010021400_v4.nc RAD_OPERA_HOURLY_RAINFALL_ACCUMULATION_202010021400_EURADCLIM_OSM_France.jpg 'EURADCLIM V4' '1-h precip depth (mm)' CbF '[5,20,35,50,65,80]' NoDrawCountries NoDrawCoastlines DoNotColorSetUnder ColorBar '(d) 2 Oct 2020 13-14 UTC' 600 29 29 29 26 NoDrawParallelsMeridians 'precipitation_amount' OSM street 12 '[6.5,7.5,43.5,44.2]' 1 6.55 44.15
